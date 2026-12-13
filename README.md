@@ -26,3 +26,27 @@ success, warning and error roles.
 | `display_name` | the theme's `name`, or the name kosm applies the kosmos under |
 | `colors` | `fg`, `bg`, `cursor`, `selection_bg`, `black` .. `white`, `bright_black` .. `bright_white`; null leaves each to tuios |
 | `chrome` | `accent`, `success`, `warning`, `error`, `info`, `surface`; null leaves each to tuios |
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
